@@ -95,10 +95,10 @@ After `array_filter()`, the original numeric array keys may have gaps. When enco
 - [x] `books.json` contains eight books and the required nested data.
 - [x] PHP files implement the requested catalog and JSON endpoints.
 - [x] `books.sql` creates and populates the database table.
-- [ ] Add the actual screenshots listed above after testing in XAMPP, a JSON validator, and Postman.
-- [ ] Confirm your section is filled in.
-- [ ] Push this folder to your GitHub repository.
-- [ ] Submit your GitHub repository link in the LMS.
+- [x] Add the actual screenshots listed above after testing in XAMPP, a JSON validator, and Postman.
+- [x] Confirm your section is filled in.
+- [x] Push this folder to your GitHub repository.
+- [x] Submit your GitHub repository link in the LMS.
 
 ## Setup Notes
 This project uses the lab's specified local MySQL connection: host `localhost`, user `root`, blank password, database `ipt2`. If your local XAMPP MySQL account has a different password, update the connection line in `books-db.php` to match your own local configuration.
