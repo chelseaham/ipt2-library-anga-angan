@@ -25,3 +25,4 @@ INSERT INTO books (isbn, title, author, `year`, copies, available, subtitle, gen
 ('978-971-0000-08', 'The Art of Public Speaking', 'Stephen E. Lucas', 2014, 3, 1, NULL, 'Education,Communication', 3, 'General Reference'),
 ('978-971-0000-09', 'A Brief History of Time', 'Stephen Hawking', 1988, 2, 1, 'From the Big Bang to Black Holes', 'Science,Astronomy', 2, 'Science'),
 ('978-971-0000-10', 'Dekada 70', 'Lualhati Bautista', 1983, 4, 1, NULL, 'Fiction,Philippine Literature', 2, 'Filipiniana');
+

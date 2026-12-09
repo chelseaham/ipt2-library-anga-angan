@@ -41,3 +41,4 @@ foreach ($rows as $row) {
 
 echo json_encode(['count' => count($books), 'books' => $books], JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
 $conn->close();
+

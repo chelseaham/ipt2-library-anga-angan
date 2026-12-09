@@ -29,3 +29,4 @@ if (isset($_GET['available']) && $_GET['available'] !== '') {
 
 $books = array_values($books);
 echo json_encode(['count' => count($books), 'books' => $books], JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+
