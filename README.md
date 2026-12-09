@@ -102,4 +102,3 @@ After `array_filter()`, the original numeric array keys may have gaps. When enco
 
 ## Setup Notes
 This project uses the lab's specified local MySQL connection: host `localhost`, user `root`, blank password, database `ipt2`. If your local XAMPP MySQL account has a different password, update the connection line in `books-db.php` to match your own local configuration.
-
