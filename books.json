@@ -1,0 +1,141 @@
+{
+    "library": "SLCB Library",
+    "books": [
+        {
+            "isbn": "978-971-0000-03",
+            "title": "Florante at Laura",
+            "author": "Francisco Balagtas",
+            "year": 1838,
+            "copies": 4,
+            "available": true,
+            "subtitle": null,
+            "genres": [
+                "Poetry",
+                "Classic"
+            ],
+            "shelf": {
+                "floor": 2,
+                "section": "Filipiniana"
+            }
+        },
+        {
+            "isbn": "978-971-0000-04",
+            "title": "Ibong Adarna",
+            "author": "Anonymous",
+            "year": 1800,
+            "copies": 3,
+            "available": true,
+            "subtitle": "A Filipino korido",
+            "genres": [
+                "Epic",
+                "Classic"
+            ],
+            "shelf": {
+                "floor": 2,
+                "section": "Filipiniana"
+            }
+        },
+        {
+            "isbn": "978-971-0000-05",
+            "title": "The Little Prince",
+            "author": "Antoine de Saint-Exupéry",
+            "year": 1943,
+            "copies": 5,
+            "available": false,
+            "subtitle": null,
+            "genres": [
+                "Fiction",
+                "Philosophy"
+            ],
+            "shelf": {
+                "floor": 1,
+                "section": "Fiction"
+            }
+        },
+        {
+            "isbn": "978-971-0000-06",
+            "title": "Introduction to Programming",
+            "author": "David Evans",
+            "year": 2011,
+            "copies": 4,
+            "available": true,
+            "subtitle": "A beginner's guide",
+            "genres": [
+                "Technology",
+                "Education"
+            ],
+            "shelf": {
+                "floor": 3,
+                "section": "Computer Studies"
+            }
+        },
+        {
+            "isbn": "978-971-0000-07",
+            "title": "Harry Potter and the Philosopher's Stone",
+            "author": "J. K. Rowling",
+            "year": 1997,
+            "copies": 2,
+            "available": false,
+            "subtitle": null,
+            "genres": [
+                "Fantasy",
+                "Fiction"
+            ],
+            "shelf": {
+                "floor": 1,
+                "section": "Fiction"
+            }
+        },
+        {
+            "isbn": "978-971-0000-08",
+            "title": "The Art of Public Speaking",
+            "author": "Stephen E. Lucas",
+            "year": 2014,
+            "copies": 3,
+            "available": true,
+            "subtitle": null,
+            "genres": [
+                "Education",
+                "Communication"
+            ],
+            "shelf": {
+                "floor": 3,
+                "section": "General Reference"
+            }
+        },
+        {
+            "isbn": "978-971-0000-09",
+            "title": "A Brief History of Time",
+            "author": "Stephen Hawking",
+            "year": 1988,
+            "copies": 2,
+            "available": true,
+            "subtitle": "From the Big Bang to Black Holes",
+            "genres": [
+                "Science",
+                "Astronomy"
+            ],
+            "shelf": {
+                "floor": 2,
+                "section": "Science"
+            }
+        },
+        {
+            "isbn": "978-971-0000-10",
+            "title": "Dekada '70",
+            "author": "Lualhati Bautista",
+            "year": 1983,
+            "copies": 4,
+            "available": true,
+            "subtitle": null,
+            "genres": [
+                "Fiction",
+                "Philippine Literature"
+            ],
+            "shelf": {
+                "floor": 2,
+                "section": "Filipiniana"
+            }
+        }
+    ]
+}
